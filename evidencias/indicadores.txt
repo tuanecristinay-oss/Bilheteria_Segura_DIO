@@ -1,0 +1,4 @@
+vendas=1
+cancelamentos=1
+conflitos=1
+correcoes=1

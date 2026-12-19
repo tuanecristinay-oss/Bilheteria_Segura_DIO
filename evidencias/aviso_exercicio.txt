@@ -1,0 +1,4 @@
+CENA FICTÍCIA DE RESGATE | Sala Aurora
+Neste exercício, uma mensagem alega que o mapa ficou indisponível e pede resgate.
+Não existe pagamento. Os arquivos de exemplo continuam legíveis.
+Suspenda as vendas no cenário até conferir as reservas mais recentes.

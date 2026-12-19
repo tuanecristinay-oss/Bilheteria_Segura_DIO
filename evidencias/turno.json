@@ -1,0 +1,46 @@
+{
+  "python": "3.12.16",
+  "cryptography": "50.0.0",
+  "capacidade": 12,
+  "contagens": {
+    "vendas": 1,
+    "cancelamentos": 1,
+    "conflitos": 1,
+    "correcoes": 1
+  },
+  "vendidas_18h00": [
+    "A01",
+    "A02",
+    "B02",
+    "C04"
+  ],
+  "vendidas_18h10": [
+    "A01",
+    "A02",
+    "B02",
+    "B03",
+    "C04"
+  ],
+  "alteracoes": [
+    "B03"
+  ],
+  "controle_aes_gcm": [
+    {
+      "horario": "18h00",
+      "bytes_csv": 146,
+      "bytes_cifrados": 162,
+      "recuperacao_identica": true,
+      "contexto_errado_recusado": true
+    },
+    {
+      "horario": "18h10",
+      "bytes_csv": 148,
+      "bytes_cifrados": 164,
+      "recuperacao_identica": true,
+      "contexto_errado_recusado": true
+    }
+  ],
+  "passos_ficticios": 14,
+  "caracteres_ficticios": 10,
+  "campo_extra_bloqueado": true
+}

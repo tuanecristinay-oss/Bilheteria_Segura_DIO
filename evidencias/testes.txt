@@ -1,0 +1,11 @@
+test_arquivos_independentes_sem_conexao (test_bilheteria.TurnoDaSala.test_arquivos_independentes_sem_conexao) ... ok
+test_boletim_bloqueia_dados_fora_da_lista_permitida (test_bilheteria.TurnoDaSala.test_boletim_bloqueia_dados_fora_da_lista_permitida) ... ok
+test_correcao_cancelamento_e_conflito (test_bilheteria.TurnoDaSala.test_correcao_cancelamento_e_conflito) ... ok
+test_identificacao_incorreta_da_sala_e_recusada (test_bilheteria.TurnoDaSala.test_identificacao_incorreta_da_sala_e_recusada) ... ok
+test_mensagem_local_nao_revela_escolhas (test_bilheteria.TurnoDaSala.test_mensagem_local_nao_revela_escolhas) ... ok
+test_restauro_das_duas_versoes (test_bilheteria.TurnoDaSala.test_restauro_das_duas_versoes) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.010s
+
+OK

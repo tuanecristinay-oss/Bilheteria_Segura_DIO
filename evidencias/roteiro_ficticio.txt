@@ -1,0 +1,4 @@
+SIMULAÇÃO | eventos definidos no programa
+18h07  B 0 4 CORRIGIR 3 CONFIRMAR
+18h08  C 0 1 CANCELAR
+18h09  A 0 2 CONFIRMAR
